@@ -1,0 +1,210 @@
+2025-08-25 13:36:21,393 - INFO - Successfully loaded data file: /Users/piyushwanchoo/Documents/Post_Doc/Papers_at_JHU/Cu_HT_spall/Data_compiler_code/your_combined_filename.csv
+2025-08-25 13:36:21,393 - INFO - Columns in the dataset: ['Filename', 'Material', 'Peak Velocity (m/s)', 'Plateau Mean Velocity (m/s)', 'Plateau Velocity StdDev (m/s)', 'Pullback Minimum (m/s)', 'Pullback Minimum Err (m/s)', 'Recompression Peak (m/s)', 'Time at Peak (ns)', 'Time at Minimum (ns)', 'Time at Recompression Peak (ns)', 'Plateau Start Time (ns)', 'Plateau End Time (ns)', 'Spall Strength (GPa)', 'Spall Strength Err (GPa)', 'Strain Rate (s^-1)', 'Strain Rate Err (s^-1)', 'Hugoniot Stress (GPa)', 'Rise Slope (m/s/s)', 'Pullback Slope (m/s/s)', 'Recompression Slope (m/s/s)', 'First Maxima (m/s)', 'First Maxima Err (m/s)', 'Minima (m/s)', 'Minima Err (m/s)', 'Recompression Velocity (m/s)', 'Time at Recompression Peak (s)', 'model_lines_info', 'model_intersections', 'Processing Status', 'Peak Shock Stress (GPa)', 'Shock Stress Error (GPa)', 'Performed By_meta', 'Date_meta', 'Launch ID', 'Experiment Type', 'Notes & Comments', 'Grant Funding', 'Drive Laser Mode', 'Oscillator Setting', 'Launch Ratio', 'System Configuration', 'High Speed Camera', 'Amplifier Setting', 'Focusing Lens Arrangement', 'Theoretical Beam Diameter', 'New Energy Measurement', 'Beam Shaper Input Beam Diameter', 'Energy', 'Beam Shaper', 'Fluence', 'Effective Focal Length', 'Return Signal Strength', 'Sample Recovery Method', 'Beam Profiler Exposure', 'Beam Profiler Gain', 'Beam Profile Filename', 'Launch Package Holder', 'Check Vacuum', 'Base Pressure', 'Experiment Day Counter', 'Seed Laser Wavelength', 'Reference Laser Wavelength', 'Performed By_material', 'Date_material', 'Spacer Flag', 'Sample Flag', 'Flyer ID', 'Sample Name', 'Spacer Type', 'Flyer Column Location', 'Spacer Attachment Method', 'Sample Attachment Method', 'Flyer Row Location', 'Spacer Attachment Adhesive', 'Cutting Procedures Used', 'Sample Diameter', 'Sample Thickness']
+2025-08-25 13:36:21,393 - INFO - Unique materials in the dataset: ['Nano' 'Poly']
+2025-08-25 13:36:21,394 - INFO - Applied log10 transformation to Strain Rate (s^-1)
+2025-08-25 13:36:21,396 - INFO - Data cleaning complete. Removed 9 invalid rows
+2025-08-25 13:36:21,400 - INFO - Poly - Final dataset: 39 samples, 2 features
+2025-08-25 13:36:21,400 - INFO - Poly - Feature ranges:
+2025-08-25 13:36:21,400 - INFO -   Strain Rate (s^-1): [1640500.000, 2433300.000]
+2025-08-25 13:36:21,400 - INFO -   Hugoniot Stress (GPa): [5.362, 8.960]
+2025-08-25 13:36:21,401 - INFO - Poly - Target range: [2.485, 3.520] GPa
+2025-08-25 13:36:21,404 - INFO - Nano - Final dataset: 73 samples, 2 features
+2025-08-25 13:36:21,404 - INFO - Nano - Feature ranges:
+2025-08-25 13:36:21,405 - INFO -   Strain Rate (s^-1): [1135900.000, 2951900.000]
+2025-08-25 13:36:21,405 - INFO -   Hugoniot Stress (GPa): [4.975, 8.264]
+2025-08-25 13:36:21,405 - INFO - Nano - Target range: [2.736, 4.348] GPa
+2025-08-25 13:36:21,409 - INFO - Performing automatic kernel selection...
+2025-08-25 13:36:21,611 - INFO -   Linear + Matern_3/2: R² = -1.2553 ± 1.3820
+2025-08-25 13:36:21,612 - INFO - Selected kernel: Linear + Matern_3/2 (R² = -1.2553)
+2025-08-25 13:36:22,055 - INFO - Enhanced BO fitted successfully:
+2025-08-25 13:36:22,056 - INFO -   Ensemble R² score: 0.8699
+2025-08-25 13:36:22,056 - INFO -   Number of GPs: 3
+2025-08-25 13:36:22,057 - INFO -   Training samples: 39
+2025-08-25 13:36:22,057 - INFO -   Best observed: 3.5198
+2025-08-25 13:36:22,066 - INFO - Generated 5 feasible candidates from 2000 total
+2025-08-25 13:36:22,066 - INFO - Enhanced BO suggested 5 experiments
+2025-08-25 13:36:22,066 - INFO - Acquisition values: [1.27720142 1.27714536 1.27711568 1.27691774 1.27680789]
+2025-08-25 13:36:22,067 - INFO - Adaptive parameters: xi=0.0037, kappa=0.9478
+2025-08-25 13:36:22,075 - INFO - Performing automatic kernel selection...
+2025-08-25 13:36:22,318 - INFO -   Linear + Matern_3/2: R² = -0.3700 ± 0.2611
+2025-08-25 13:36:22,319 - INFO - Selected kernel: Linear + Matern_3/2 (R² = -0.3700)
+2025-08-25 13:36:22,919 - INFO - Enhanced BO fitted successfully:
+2025-08-25 13:36:22,920 - INFO -   Ensemble R² score: 0.9934
+2025-08-25 13:36:22,920 - INFO -   Number of GPs: 3
+2025-08-25 13:36:22,920 - INFO -   Training samples: 73
+2025-08-25 13:36:22,921 - INFO -   Best observed: 4.3480
+2025-08-25 13:36:22,931 - INFO - Generated 5 feasible candidates from 1985 total
+2025-08-25 13:36:22,932 - INFO - Enhanced BO suggested 5 experiments
+2025-08-25 13:36:22,932 - INFO - Acquisition values: [1.53194532 1.52740452 1.52737131 1.52729923 1.52081784]
+2025-08-25 13:36:22,932 - INFO - Adaptive parameters: xi=0.0037, kappa=0.9507
+2025-08-25 13:36:27,838 - ERROR - Error in analysis: 
+    Invalid value of type 'builtins.str' received for the 'colorscale' property of surface
+        Received value: 'blue'
+
+    The 'colorscale' property is a colorscale and may be
+    specified as:
+      - A list of colors that will be spaced evenly to create the colorscale.
+        Many predefined colorscale lists are included in the sequential, diverging,
+        and cyclical modules in the plotly.colors package.
+      - A list of 2-element lists where the first element is the
+        normalized color level value (starting at 0 and ending at 1),
+        and the second item is a valid color string.
+        (e.g. [[0, 'green'], [0.5, 'red'], [1.0, 'rgb(0, 0, 255)']])
+      - One of the following named colorscales:
+            ['aggrnyl', 'agsunset', 'algae', 'amp', 'armyrose', 'balance',
+             'blackbody', 'bluered', 'blues', 'blugrn', 'bluyl', 'brbg',
+             'brwnyl', 'bugn', 'bupu', 'burg', 'burgyl', 'cividis', 'curl',
+             'darkmint', 'deep', 'delta', 'dense', 'earth', 'edge', 'electric',
+             'emrld', 'fall', 'geyser', 'gnbu', 'gray', 'greens', 'greys',
+             'haline', 'hot', 'hsv', 'ice', 'icefire', 'inferno', 'jet',
+             'magenta', 'magma', 'matter', 'mint', 'mrybm', 'mygbm', 'oranges',
+             'orrd', 'oryel', 'oxy', 'peach', 'phase', 'picnic', 'pinkyl',
+             'piyg', 'plasma', 'plotly3', 'portland', 'prgn', 'pubu', 'pubugn',
+             'puor', 'purd', 'purp', 'purples', 'purpor', 'rainbow', 'rdbu',
+             'rdgy', 'rdpu', 'rdylbu', 'rdylgn', 'redor', 'reds', 'solar',
+             'spectral', 'speed', 'sunset', 'sunsetdark', 'teal', 'tealgrn',
+             'tealrose', 'tempo', 'temps', 'thermal', 'tropic', 'turbid',
+             'turbo', 'twilight', 'viridis', 'ylgn', 'ylgnbu', 'ylorbr',
+             'ylorrd'].
+        Appending '_r' to a named colorscale reverses it.
+
+2025-08-25 13:36:27,842 - INFO - Successfully loaded data file: /Users/piyushwanchoo/Documents/Post_Doc/Papers_at_JHU/Cu_HT_spall/Data_compiler_code/your_combined_filename.csv
+2025-08-25 13:36:27,842 - INFO - Columns in the dataset: ['Filename', 'Material', 'Peak Velocity (m/s)', 'Plateau Mean Velocity (m/s)', 'Plateau Velocity StdDev (m/s)', 'Pullback Minimum (m/s)', 'Pullback Minimum Err (m/s)', 'Recompression Peak (m/s)', 'Time at Peak (ns)', 'Time at Minimum (ns)', 'Time at Recompression Peak (ns)', 'Plateau Start Time (ns)', 'Plateau End Time (ns)', 'Spall Strength (GPa)', 'Spall Strength Err (GPa)', 'Strain Rate (s^-1)', 'Strain Rate Err (s^-1)', 'Hugoniot Stress (GPa)', 'Rise Slope (m/s/s)', 'Pullback Slope (m/s/s)', 'Recompression Slope (m/s/s)', 'First Maxima (m/s)', 'First Maxima Err (m/s)', 'Minima (m/s)', 'Minima Err (m/s)', 'Recompression Velocity (m/s)', 'Time at Recompression Peak (s)', 'model_lines_info', 'model_intersections', 'Processing Status', 'Peak Shock Stress (GPa)', 'Shock Stress Error (GPa)', 'Performed By_meta', 'Date_meta', 'Launch ID', 'Experiment Type', 'Notes & Comments', 'Grant Funding', 'Drive Laser Mode', 'Oscillator Setting', 'Launch Ratio', 'System Configuration', 'High Speed Camera', 'Amplifier Setting', 'Focusing Lens Arrangement', 'Theoretical Beam Diameter', 'New Energy Measurement', 'Beam Shaper Input Beam Diameter', 'Energy', 'Beam Shaper', 'Fluence', 'Effective Focal Length', 'Return Signal Strength', 'Sample Recovery Method', 'Beam Profiler Exposure', 'Beam Profiler Gain', 'Beam Profile Filename', 'Launch Package Holder', 'Check Vacuum', 'Base Pressure', 'Experiment Day Counter', 'Seed Laser Wavelength', 'Reference Laser Wavelength', 'Performed By_material', 'Date_material', 'Spacer Flag', 'Sample Flag', 'Flyer ID', 'Sample Name', 'Spacer Type', 'Flyer Column Location', 'Spacer Attachment Method', 'Sample Attachment Method', 'Flyer Row Location', 'Spacer Attachment Adhesive', 'Cutting Procedures Used', 'Sample Diameter', 'Sample Thickness']
+2025-08-25 13:36:27,843 - INFO - Unique materials in the dataset: ['Nano' 'Poly']
+2025-08-25 13:36:27,843 - INFO - Applied log10 transformation to Strain Rate (s^-1)
+2025-08-25 13:36:27,844 - INFO - Data cleaning complete. Removed 9 invalid rows
+2025-08-25 13:36:27,848 - INFO - Poly - Final dataset: 40 samples, 2 features
+2025-08-25 13:36:27,848 - INFO - Poly - Feature ranges:
+2025-08-25 13:36:27,848 - INFO -   Strain Rate (s^-1): [953140.000, 2433300.000]
+2025-08-25 13:36:27,848 - INFO -   Hugoniot Stress (GPa): [5.362, 8.960]
+2025-08-25 13:36:27,849 - INFO - Poly - Target range: [2.485, 3.520] GPa
+2025-08-25 13:36:27,853 - INFO - Nano - Final dataset: 75 samples, 2 features
+2025-08-25 13:36:27,854 - INFO - Nano - Feature ranges:
+2025-08-25 13:36:27,854 - INFO -   Strain Rate (s^-1): [1135900.000, 2951900.000]
+2025-08-25 13:36:27,854 - INFO -   Hugoniot Stress (GPa): [4.975, 8.264]
+2025-08-25 13:36:27,854 - INFO - Nano - Target range: [2.736, 4.348] GPa
+2025-08-25 13:36:27,858 - INFO - Performing automatic kernel selection...
+2025-08-25 13:36:28,066 - INFO -   Linear + Matern_3/2: R² = -1.1750 ± 1.4088
+2025-08-25 13:36:28,067 - INFO - Selected kernel: Linear + Matern_3/2 (R² = -1.1750)
+2025-08-25 13:36:28,533 - INFO - Enhanced BO fitted successfully:
+2025-08-25 13:36:28,533 - INFO -   Ensemble R² score: 0.8662
+2025-08-25 13:36:28,534 - INFO -   Number of GPs: 3
+2025-08-25 13:36:28,534 - INFO -   Training samples: 40
+2025-08-25 13:36:28,534 - INFO -   Best observed: 3.5198
+2025-08-25 13:36:28,543 - INFO - Generated 3 feasible candidates from 2000 total
+2025-08-25 13:36:28,543 - INFO - Enhanced BO suggested 3 experiments
+2025-08-25 13:36:28,544 - INFO - Acquisition values: [1.30577096 1.3056527  1.30487782]
+2025-08-25 13:36:28,544 - INFO - Adaptive parameters: xi=0.0037, kappa=0.9479
+2025-08-25 13:36:28,550 - INFO - Performing automatic kernel selection...
+2025-08-25 13:36:28,809 - INFO -   Linear + Matern_3/2: R² = -0.3037 ± 0.3222
+2025-08-25 13:36:28,809 - INFO - Selected kernel: Linear + Matern_3/2 (R² = -0.3037)
+2025-08-25 13:36:29,440 - INFO - Enhanced BO fitted successfully:
+2025-08-25 13:36:29,440 - INFO -   Ensemble R² score: 0.9932
+2025-08-25 13:36:29,440 - INFO -   Number of GPs: 3
+2025-08-25 13:36:29,441 - INFO -   Training samples: 75
+2025-08-25 13:36:29,441 - INFO -   Best observed: 4.3480
+2025-08-25 13:36:29,451 - INFO - Generated 3 feasible candidates from 1980 total
+2025-08-25 13:36:29,451 - INFO - Enhanced BO suggested 3 experiments
+2025-08-25 13:36:29,452 - INFO - Acquisition values: [1.54568826 1.53405845 1.53346001]
+2025-08-25 13:36:29,452 - INFO - Adaptive parameters: xi=0.0037, kappa=0.9525
+2025-08-25 13:36:34,643 - ERROR - Error in analysis: 
+    Invalid value of type 'builtins.str' received for the 'colorscale' property of surface
+        Received value: 'blue'
+
+    The 'colorscale' property is a colorscale and may be
+    specified as:
+      - A list of colors that will be spaced evenly to create the colorscale.
+        Many predefined colorscale lists are included in the sequential, diverging,
+        and cyclical modules in the plotly.colors package.
+      - A list of 2-element lists where the first element is the
+        normalized color level value (starting at 0 and ending at 1),
+        and the second item is a valid color string.
+        (e.g. [[0, 'green'], [0.5, 'red'], [1.0, 'rgb(0, 0, 255)']])
+      - One of the following named colorscales:
+            ['aggrnyl', 'agsunset', 'algae', 'amp', 'armyrose', 'balance',
+             'blackbody', 'bluered', 'blues', 'blugrn', 'bluyl', 'brbg',
+             'brwnyl', 'bugn', 'bupu', 'burg', 'burgyl', 'cividis', 'curl',
+             'darkmint', 'deep', 'delta', 'dense', 'earth', 'edge', 'electric',
+             'emrld', 'fall', 'geyser', 'gnbu', 'gray', 'greens', 'greys',
+             'haline', 'hot', 'hsv', 'ice', 'icefire', 'inferno', 'jet',
+             'magenta', 'magma', 'matter', 'mint', 'mrybm', 'mygbm', 'oranges',
+             'orrd', 'oryel', 'oxy', 'peach', 'phase', 'picnic', 'pinkyl',
+             'piyg', 'plasma', 'plotly3', 'portland', 'prgn', 'pubu', 'pubugn',
+             'puor', 'purd', 'purp', 'purples', 'purpor', 'rainbow', 'rdbu',
+             'rdgy', 'rdpu', 'rdylbu', 'rdylgn', 'redor', 'reds', 'solar',
+             'spectral', 'speed', 'sunset', 'sunsetdark', 'teal', 'tealgrn',
+             'tealrose', 'tempo', 'temps', 'thermal', 'tropic', 'turbid',
+             'turbo', 'twilight', 'viridis', 'ylgn', 'ylgnbu', 'ylorbr',
+             'ylorrd'].
+        Appending '_r' to a named colorscale reverses it.
+
+2025-08-25 13:36:34,648 - INFO - Successfully loaded data file: /Users/piyushwanchoo/Documents/Post_Doc/Papers_at_JHU/Cu_HT_spall/Data_compiler_code/your_combined_filename.csv
+2025-08-25 13:36:34,648 - INFO - Columns in the dataset: ['Filename', 'Material', 'Peak Velocity (m/s)', 'Plateau Mean Velocity (m/s)', 'Plateau Velocity StdDev (m/s)', 'Pullback Minimum (m/s)', 'Pullback Minimum Err (m/s)', 'Recompression Peak (m/s)', 'Time at Peak (ns)', 'Time at Minimum (ns)', 'Time at Recompression Peak (ns)', 'Plateau Start Time (ns)', 'Plateau End Time (ns)', 'Spall Strength (GPa)', 'Spall Strength Err (GPa)', 'Strain Rate (s^-1)', 'Strain Rate Err (s^-1)', 'Hugoniot Stress (GPa)', 'Rise Slope (m/s/s)', 'Pullback Slope (m/s/s)', 'Recompression Slope (m/s/s)', 'First Maxima (m/s)', 'First Maxima Err (m/s)', 'Minima (m/s)', 'Minima Err (m/s)', 'Recompression Velocity (m/s)', 'Time at Recompression Peak (s)', 'model_lines_info', 'model_intersections', 'Processing Status', 'Peak Shock Stress (GPa)', 'Shock Stress Error (GPa)', 'Performed By_meta', 'Date_meta', 'Launch ID', 'Experiment Type', 'Notes & Comments', 'Grant Funding', 'Drive Laser Mode', 'Oscillator Setting', 'Launch Ratio', 'System Configuration', 'High Speed Camera', 'Amplifier Setting', 'Focusing Lens Arrangement', 'Theoretical Beam Diameter', 'New Energy Measurement', 'Beam Shaper Input Beam Diameter', 'Energy', 'Beam Shaper', 'Fluence', 'Effective Focal Length', 'Return Signal Strength', 'Sample Recovery Method', 'Beam Profiler Exposure', 'Beam Profiler Gain', 'Beam Profile Filename', 'Launch Package Holder', 'Check Vacuum', 'Base Pressure', 'Experiment Day Counter', 'Seed Laser Wavelength', 'Reference Laser Wavelength', 'Performed By_material', 'Date_material', 'Spacer Flag', 'Sample Flag', 'Flyer ID', 'Sample Name', 'Spacer Type', 'Flyer Column Location', 'Spacer Attachment Method', 'Sample Attachment Method', 'Flyer Row Location', 'Spacer Attachment Adhesive', 'Cutting Procedures Used', 'Sample Diameter', 'Sample Thickness']
+2025-08-25 13:36:34,648 - INFO - Unique materials in the dataset: ['Nano' 'Poly']
+2025-08-25 13:36:34,649 - INFO - Applied log10 transformation to Strain Rate (s^-1)
+2025-08-25 13:36:34,650 - INFO - Data cleaning complete. Removed 9 invalid rows
+2025-08-25 13:36:34,653 - INFO - Poly - Final dataset: 46 samples, 2 features
+2025-08-25 13:36:34,653 - INFO - Poly - Feature ranges:
+2025-08-25 13:36:34,654 - INFO -   Strain Rate (s^-1): [953140.000, 2476500.000]
+2025-08-25 13:36:34,654 - INFO -   Hugoniot Stress (GPa): [5.362, 8.960]
+2025-08-25 13:36:34,654 - INFO - Poly - Target range: [2.485, 3.520] GPa
+2025-08-25 13:36:34,657 - INFO - Nano - Final dataset: 83 samples, 2 features
+2025-08-25 13:36:34,658 - INFO - Nano - Feature ranges:
+2025-08-25 13:36:34,658 - INFO -   Strain Rate (s^-1): [966420.000, 3210200.000]
+2025-08-25 13:36:34,658 - INFO -   Hugoniot Stress (GPa): [4.975, 8.264]
+2025-08-25 13:36:34,659 - INFO - Nano - Target range: [2.542, 4.348] GPa
+2025-08-25 13:36:34,661 - INFO - Performing automatic kernel selection...
+2025-08-25 13:36:34,864 - INFO -   Linear + Matern_3/2: R² = -0.6642 ± 0.4913
+2025-08-25 13:36:34,864 - INFO - Selected kernel: Linear + Matern_3/2 (R² = -0.6642)
+2025-08-25 13:36:35,313 - INFO - Enhanced BO fitted successfully:
+2025-08-25 13:36:35,314 - INFO -   Ensemble R² score: 0.9249
+2025-08-25 13:36:35,314 - INFO -   Number of GPs: 3
+2025-08-25 13:36:35,314 - INFO -   Training samples: 46
+2025-08-25 13:36:35,315 - INFO -   Best observed: 3.5198
+2025-08-25 13:36:35,323 - INFO - Generated 4 feasible candidates from 2000 total
+2025-08-25 13:36:35,323 - INFO - Enhanced BO suggested 4 experiments
+2025-08-25 13:36:35,323 - INFO - Acquisition values: [1.28561257 1.28402035 1.2825536  1.28209051]
+2025-08-25 13:36:35,324 - INFO - Adaptive parameters: xi=0.0037, kappa=0.9492
+2025-08-25 13:36:35,330 - INFO - Performing automatic kernel selection...
+2025-08-25 13:36:35,561 - INFO -   Linear + Matern_3/2: R² = -0.1990 ± 0.1455
+2025-08-25 13:36:35,562 - INFO - Selected kernel: Linear + Matern_3/2 (R² = -0.1990)
+2025-08-25 13:36:36,190 - INFO - Enhanced BO fitted successfully:
+2025-08-25 13:36:36,191 - INFO -   Ensemble R² score: 0.9868
+2025-08-25 13:36:36,191 - INFO -   Number of GPs: 3
+2025-08-25 13:36:36,192 - INFO -   Training samples: 83
+2025-08-25 13:36:36,192 - INFO -   Best observed: 4.3480
+2025-08-25 13:36:36,207 - INFO - Generated 4 feasible candidates from 1986 total
+2025-08-25 13:36:36,207 - INFO - Enhanced BO suggested 4 experiments
+2025-08-25 13:36:36,207 - INFO - Acquisition values: [1.5236905  1.51490102 1.51216441 1.50661878]
+2025-08-25 13:36:36,208 - INFO - Adaptive parameters: xi=0.0037, kappa=0.9535
+2025-08-25 13:36:42,687 - ERROR - Error in analysis: 
+    Invalid value of type 'builtins.str' received for the 'colorscale' property of surface
+        Received value: 'blue'
+
+    The 'colorscale' property is a colorscale and may be
+    specified as:
+      - A list of colors that will be spaced evenly to create the colorscale.
+        Many predefined colorscale lists are included in the sequential, diverging,
+        and cyclical modules in the plotly.colors package.
+      - A list of 2-element lists where the first element is the
+        normalized color level value (starting at 0 and ending at 1),
+        and the second item is a valid color string.
+        (e.g. [[0, 'green'], [0.5, 'red'], [1.0, 'rgb(0, 0, 255)']])
+      - One of the following named colorscales:
+            ['aggrnyl', 'agsunset', 'algae', 'amp', 'armyrose', 'balance',
+             'blackbody', 'bluered', 'blues', 'blugrn', 'bluyl', 'brbg',
+             'brwnyl', 'bugn', 'bupu', 'burg', 'burgyl', 'cividis', 'curl',
+             'darkmint', 'deep', 'delta', 'dense', 'earth', 'edge', 'electric',
+             'emrld', 'fall', 'geyser', 'gnbu', 'gray', 'greens', 'greys',
+             'haline', 'hot', 'hsv', 'ice', 'icefire', 'inferno', 'jet',
+             'magenta', 'magma', 'matter', 'mint', 'mrybm', 'mygbm', 'oranges',
+             'orrd', 'oryel', 'oxy', 'peach', 'phase', 'picnic', 'pinkyl',
+             'piyg', 'plasma', 'plotly3', 'portland', 'prgn', 'pubu', 'pubugn',
+             'puor', 'purd', 'purp', 'purples', 'purpor', 'rainbow', 'rdbu',
+             'rdgy', 'rdpu', 'rdylbu', 'rdylgn', 'redor', 'reds', 'solar',
+             'spectral', 'speed', 'sunset', 'sunsetdark', 'teal', 'tealgrn',
+             'tealrose', 'tempo', 'temps', 'thermal', 'tropic', 'turbid',
+             'turbo', 'twilight', 'viridis', 'ylgn', 'ylgnbu', 'ylorbr',
+             'ylorrd'].
+        Appending '_r' to a named colorscale reverses it.
+

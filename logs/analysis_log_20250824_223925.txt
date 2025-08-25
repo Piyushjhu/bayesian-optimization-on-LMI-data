@@ -1,0 +1,108 @@
+2025-08-24 22:39:25,484 - INFO - Successfully loaded data file: /Users/piyushwanchoo/Documents/Post_Doc/Papers_at_JHU/Cu_HT_spall/Data_compiler_code/your_combined_filename.csv
+2025-08-24 22:39:25,485 - INFO - Columns in the dataset: ['Filename', 'Material', 'Peak Velocity (m/s)', 'Plateau Mean Velocity (m/s)', 'Plateau Velocity StdDev (m/s)', 'Pullback Minimum (m/s)', 'Pullback Minimum Err (m/s)', 'Recompression Peak (m/s)', 'Time at Peak (ns)', 'Time at Minimum (ns)', 'Time at Recompression Peak (ns)', 'Plateau Start Time (ns)', 'Plateau End Time (ns)', 'Spall Strength (GPa)', 'Spall Strength Err (GPa)', 'Strain Rate (s^-1)', 'Strain Rate Err (s^-1)', 'Hugoniot Stress (GPa)', 'Rise Slope (m/s/s)', 'Pullback Slope (m/s/s)', 'Recompression Slope (m/s/s)', 'First Maxima (m/s)', 'First Maxima Err (m/s)', 'Minima (m/s)', 'Minima Err (m/s)', 'Recompression Velocity (m/s)', 'Time at Recompression Peak (s)', 'model_lines_info', 'model_intersections', 'Processing Status', 'Peak Shock Stress (GPa)', 'Shock Stress Error (GPa)', 'Performed By_meta', 'Date_meta', 'Launch ID', 'Experiment Type', 'Notes & Comments', 'Grant Funding', 'Drive Laser Mode', 'Oscillator Setting', 'Launch Ratio', 'System Configuration', 'High Speed Camera', 'Amplifier Setting', 'Focusing Lens Arrangement', 'Theoretical Beam Diameter', 'New Energy Measurement', 'Beam Shaper Input Beam Diameter', 'Energy', 'Beam Shaper', 'Fluence', 'Effective Focal Length', 'Return Signal Strength', 'Sample Recovery Method', 'Beam Profiler Exposure', 'Beam Profiler Gain', 'Beam Profile Filename', 'Launch Package Holder', 'Check Vacuum', 'Base Pressure', 'Experiment Day Counter', 'Seed Laser Wavelength', 'Reference Laser Wavelength', 'Performed By_material', 'Date_material', 'Spacer Flag', 'Sample Flag', 'Flyer ID', 'Sample Name', 'Spacer Type', 'Flyer Column Location', 'Spacer Attachment Method', 'Sample Attachment Method', 'Flyer Row Location', 'Spacer Attachment Adhesive', 'Cutting Procedures Used', 'Sample Diameter', 'Sample Thickness']
+2025-08-24 22:39:25,485 - INFO - Unique materials in the dataset: ['Nano' 'Poly']
+2025-08-24 22:39:25,486 - INFO - Applied log10 transformation to Strain Rate (s^-1)
+2025-08-24 22:39:25,487 - INFO - Data cleaning complete. Removed 9 invalid rows
+2025-08-24 22:39:25,491 - INFO - Poly - Final dataset: 44 samples, 2 features
+2025-08-24 22:39:25,491 - INFO - Poly - Feature ranges:
+2025-08-24 22:39:25,492 - INFO -   Strain Rate (s^-1): [1640500.000, 2476500.000]
+2025-08-24 22:39:25,492 - INFO -   Hugoniot Stress (GPa): [5.362, 8.960]
+2025-08-24 22:39:25,493 - INFO - Poly - Target range: [2.485, 3.520] GPa
+2025-08-24 22:39:25,497 - INFO - Nano - Final dataset: 77 samples, 2 features
+2025-08-24 22:39:25,497 - INFO - Nano - Feature ranges:
+2025-08-24 22:39:25,497 - INFO -   Strain Rate (s^-1): [1135900.000, 2951900.000]
+2025-08-24 22:39:25,497 - INFO -   Hugoniot Stress (GPa): [4.975, 8.264]
+2025-08-24 22:39:25,498 - INFO - Nano - Target range: [2.736, 4.348] GPa
+2025-08-24 22:39:25,501 - ERROR - Error in analysis: 'BayesianOptimizationConfig' object has no attribute 'constraint_handling'
+2025-08-24 22:39:25,502 - ERROR - Error loading data file: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-24 22:39:25,503 - ERROR - Error in analysis: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-24 22:39:25,504 - ERROR - Error loading data file: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-24 22:39:25,504 - ERROR - Error in analysis: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-25 12:07:42,136 - INFO - Successfully loaded data file: /Users/piyushwanchoo/Documents/Post_Doc/Papers_at_JHU/Cu_HT_spall/Data_compiler_code/your_combined_filename.csv
+2025-08-25 12:07:42,137 - INFO - Columns in the dataset: ['Filename', 'Material', 'Peak Velocity (m/s)', 'Plateau Mean Velocity (m/s)', 'Plateau Velocity StdDev (m/s)', 'Pullback Minimum (m/s)', 'Pullback Minimum Err (m/s)', 'Recompression Peak (m/s)', 'Time at Peak (ns)', 'Time at Minimum (ns)', 'Time at Recompression Peak (ns)', 'Plateau Start Time (ns)', 'Plateau End Time (ns)', 'Spall Strength (GPa)', 'Spall Strength Err (GPa)', 'Strain Rate (s^-1)', 'Strain Rate Err (s^-1)', 'Hugoniot Stress (GPa)', 'Rise Slope (m/s/s)', 'Pullback Slope (m/s/s)', 'Recompression Slope (m/s/s)', 'First Maxima (m/s)', 'First Maxima Err (m/s)', 'Minima (m/s)', 'Minima Err (m/s)', 'Recompression Velocity (m/s)', 'Time at Recompression Peak (s)', 'model_lines_info', 'model_intersections', 'Processing Status', 'Peak Shock Stress (GPa)', 'Shock Stress Error (GPa)', 'Performed By_meta', 'Date_meta', 'Launch ID', 'Experiment Type', 'Notes & Comments', 'Grant Funding', 'Drive Laser Mode', 'Oscillator Setting', 'Launch Ratio', 'System Configuration', 'High Speed Camera', 'Amplifier Setting', 'Focusing Lens Arrangement', 'Theoretical Beam Diameter', 'New Energy Measurement', 'Beam Shaper Input Beam Diameter', 'Energy', 'Beam Shaper', 'Fluence', 'Effective Focal Length', 'Return Signal Strength', 'Sample Recovery Method', 'Beam Profiler Exposure', 'Beam Profiler Gain', 'Beam Profile Filename', 'Launch Package Holder', 'Check Vacuum', 'Base Pressure', 'Experiment Day Counter', 'Seed Laser Wavelength', 'Reference Laser Wavelength', 'Performed By_material', 'Date_material', 'Spacer Flag', 'Sample Flag', 'Flyer ID', 'Sample Name', 'Spacer Type', 'Flyer Column Location', 'Spacer Attachment Method', 'Sample Attachment Method', 'Flyer Row Location', 'Spacer Attachment Adhesive', 'Cutting Procedures Used', 'Sample Diameter', 'Sample Thickness']
+2025-08-25 12:07:42,138 - INFO - Unique materials in the dataset: ['Nano' 'Poly']
+2025-08-25 12:07:42,140 - INFO - Applied log10 transformation to Strain Rate (s^-1)
+2025-08-25 12:07:42,144 - INFO - Data cleaning complete. Removed 9 invalid rows
+2025-08-25 12:07:42,151 - INFO - Poly - Final dataset: 45 samples, 2 features
+2025-08-25 12:07:42,151 - INFO - Poly - Feature ranges:
+2025-08-25 12:07:42,152 - INFO -   Strain Rate (s^-1): [1640500.000, 2476500.000]
+2025-08-25 12:07:42,152 - INFO -   Hugoniot Stress (GPa): [5.362, 8.960]
+2025-08-25 12:07:42,153 - INFO - Poly - Target range: [2.485, 3.520] GPa
+2025-08-25 12:07:42,158 - INFO - Nano - Final dataset: 82 samples, 2 features
+2025-08-25 12:07:42,158 - INFO - Nano - Feature ranges:
+2025-08-25 12:07:42,159 - INFO -   Strain Rate (s^-1): [966420.000, 3210200.000]
+2025-08-25 12:07:42,159 - INFO -   Hugoniot Stress (GPa): [4.975, 8.264]
+2025-08-25 12:07:42,159 - INFO - Nano - Target range: [2.542, 4.348] GPa
+2025-08-25 12:07:42,163 - ERROR - Error in analysis: 'BayesianOptimizationConfig' object has no attribute 'constraint_handling'
+2025-08-25 12:07:42,166 - ERROR - Error loading data file: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-25 12:07:42,166 - ERROR - Error in analysis: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-25 12:07:42,167 - ERROR - Error loading data file: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-25 12:07:42,167 - ERROR - Error in analysis: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-25 12:19:41,298 - INFO - Successfully loaded data file: /Users/piyushwanchoo/Documents/Post_Doc/Papers_at_JHU/Cu_HT_spall/Data_compiler_code/your_combined_filename.csv
+2025-08-25 12:19:41,299 - INFO - Columns in the dataset: ['Filename', 'Material', 'Peak Velocity (m/s)', 'Plateau Mean Velocity (m/s)', 'Plateau Velocity StdDev (m/s)', 'Pullback Minimum (m/s)', 'Pullback Minimum Err (m/s)', 'Recompression Peak (m/s)', 'Time at Peak (ns)', 'Time at Minimum (ns)', 'Time at Recompression Peak (ns)', 'Plateau Start Time (ns)', 'Plateau End Time (ns)', 'Spall Strength (GPa)', 'Spall Strength Err (GPa)', 'Strain Rate (s^-1)', 'Strain Rate Err (s^-1)', 'Hugoniot Stress (GPa)', 'Rise Slope (m/s/s)', 'Pullback Slope (m/s/s)', 'Recompression Slope (m/s/s)', 'First Maxima (m/s)', 'First Maxima Err (m/s)', 'Minima (m/s)', 'Minima Err (m/s)', 'Recompression Velocity (m/s)', 'Time at Recompression Peak (s)', 'model_lines_info', 'model_intersections', 'Processing Status', 'Peak Shock Stress (GPa)', 'Shock Stress Error (GPa)', 'Performed By_meta', 'Date_meta', 'Launch ID', 'Experiment Type', 'Notes & Comments', 'Grant Funding', 'Drive Laser Mode', 'Oscillator Setting', 'Launch Ratio', 'System Configuration', 'High Speed Camera', 'Amplifier Setting', 'Focusing Lens Arrangement', 'Theoretical Beam Diameter', 'New Energy Measurement', 'Beam Shaper Input Beam Diameter', 'Energy', 'Beam Shaper', 'Fluence', 'Effective Focal Length', 'Return Signal Strength', 'Sample Recovery Method', 'Beam Profiler Exposure', 'Beam Profiler Gain', 'Beam Profile Filename', 'Launch Package Holder', 'Check Vacuum', 'Base Pressure', 'Experiment Day Counter', 'Seed Laser Wavelength', 'Reference Laser Wavelength', 'Performed By_material', 'Date_material', 'Spacer Flag', 'Sample Flag', 'Flyer ID', 'Sample Name', 'Spacer Type', 'Flyer Column Location', 'Spacer Attachment Method', 'Sample Attachment Method', 'Flyer Row Location', 'Spacer Attachment Adhesive', 'Cutting Procedures Used', 'Sample Diameter', 'Sample Thickness']
+2025-08-25 12:19:41,300 - INFO - Unique materials in the dataset: ['Nano' 'Poly']
+2025-08-25 12:19:41,301 - INFO - Applied log10 transformation to Strain Rate (s^-1)
+2025-08-25 12:19:41,305 - INFO - Data cleaning complete. Removed 9 invalid rows
+2025-08-25 12:19:41,310 - INFO - Poly - Final dataset: 45 samples, 2 features
+2025-08-25 12:19:41,311 - INFO - Poly - Feature ranges:
+2025-08-25 12:19:41,311 - INFO -   Strain Rate (s^-1): [1640500.000, 2476500.000]
+2025-08-25 12:19:41,312 - INFO -   Hugoniot Stress (GPa): [5.362, 8.960]
+2025-08-25 12:19:41,312 - INFO - Poly - Target range: [2.485, 3.520] GPa
+2025-08-25 12:19:41,317 - INFO - Nano - Final dataset: 82 samples, 2 features
+2025-08-25 12:19:41,318 - INFO - Nano - Feature ranges:
+2025-08-25 12:19:41,319 - INFO -   Strain Rate (s^-1): [966420.000, 3210200.000]
+2025-08-25 12:19:41,319 - INFO -   Hugoniot Stress (GPa): [4.975, 8.264]
+2025-08-25 12:19:41,319 - INFO - Nano - Target range: [2.542, 4.348] GPa
+2025-08-25 12:19:41,323 - ERROR - Error in analysis: 'BayesianOptimizationConfig' object has no attribute 'constraint_handling'
+2025-08-25 12:19:41,324 - ERROR - Error loading data file: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-25 12:19:41,325 - ERROR - Error in analysis: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-25 12:19:41,326 - ERROR - Error loading data file: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-25 12:19:41,327 - ERROR - Error in analysis: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-25 13:35:25,593 - INFO - Successfully loaded data file: /Users/piyushwanchoo/Documents/Post_Doc/Papers_at_JHU/Cu_HT_spall/Data_compiler_code/your_combined_filename.csv
+2025-08-25 13:35:25,594 - INFO - Columns in the dataset: ['Filename', 'Material', 'Peak Velocity (m/s)', 'Plateau Mean Velocity (m/s)', 'Plateau Velocity StdDev (m/s)', 'Pullback Minimum (m/s)', 'Pullback Minimum Err (m/s)', 'Recompression Peak (m/s)', 'Time at Peak (ns)', 'Time at Minimum (ns)', 'Time at Recompression Peak (ns)', 'Plateau Start Time (ns)', 'Plateau End Time (ns)', 'Spall Strength (GPa)', 'Spall Strength Err (GPa)', 'Strain Rate (s^-1)', 'Strain Rate Err (s^-1)', 'Hugoniot Stress (GPa)', 'Rise Slope (m/s/s)', 'Pullback Slope (m/s/s)', 'Recompression Slope (m/s/s)', 'First Maxima (m/s)', 'First Maxima Err (m/s)', 'Minima (m/s)', 'Minima Err (m/s)', 'Recompression Velocity (m/s)', 'Time at Recompression Peak (s)', 'model_lines_info', 'model_intersections', 'Processing Status', 'Peak Shock Stress (GPa)', 'Shock Stress Error (GPa)', 'Performed By_meta', 'Date_meta', 'Launch ID', 'Experiment Type', 'Notes & Comments', 'Grant Funding', 'Drive Laser Mode', 'Oscillator Setting', 'Launch Ratio', 'System Configuration', 'High Speed Camera', 'Amplifier Setting', 'Focusing Lens Arrangement', 'Theoretical Beam Diameter', 'New Energy Measurement', 'Beam Shaper Input Beam Diameter', 'Energy', 'Beam Shaper', 'Fluence', 'Effective Focal Length', 'Return Signal Strength', 'Sample Recovery Method', 'Beam Profiler Exposure', 'Beam Profiler Gain', 'Beam Profile Filename', 'Launch Package Holder', 'Check Vacuum', 'Base Pressure', 'Experiment Day Counter', 'Seed Laser Wavelength', 'Reference Laser Wavelength', 'Performed By_material', 'Date_material', 'Spacer Flag', 'Sample Flag', 'Flyer ID', 'Sample Name', 'Spacer Type', 'Flyer Column Location', 'Spacer Attachment Method', 'Sample Attachment Method', 'Flyer Row Location', 'Spacer Attachment Adhesive', 'Cutting Procedures Used', 'Sample Diameter', 'Sample Thickness']
+2025-08-25 13:35:25,596 - INFO - Unique materials in the dataset: ['Nano' 'Poly']
+2025-08-25 13:35:25,597 - INFO - Applied log10 transformation to Strain Rate (s^-1)
+2025-08-25 13:35:25,603 - INFO - Data cleaning complete. Removed 9 invalid rows
+2025-08-25 13:35:25,610 - INFO - Poly - Final dataset: 45 samples, 2 features
+2025-08-25 13:35:25,612 - INFO - Poly - Feature ranges:
+2025-08-25 13:35:25,613 - INFO -   Strain Rate (s^-1): [1640500.000, 2476500.000]
+2025-08-25 13:35:25,614 - INFO -   Hugoniot Stress (GPa): [5.362, 8.960]
+2025-08-25 13:35:25,614 - INFO - Poly - Target range: [2.485, 3.520] GPa
+2025-08-25 13:35:25,620 - INFO - Nano - Final dataset: 82 samples, 2 features
+2025-08-25 13:35:25,620 - INFO - Nano - Feature ranges:
+2025-08-25 13:35:25,621 - INFO -   Strain Rate (s^-1): [966420.000, 3210200.000]
+2025-08-25 13:35:25,621 - INFO -   Hugoniot Stress (GPa): [4.975, 8.264]
+2025-08-25 13:35:25,621 - INFO - Nano - Target range: [2.542, 4.348] GPa
+2025-08-25 13:35:25,626 - ERROR - Error in analysis: 'BayesianOptimizationConfig' object has no attribute 'constraint_handling'
+2025-08-25 13:35:25,631 - INFO - Successfully loaded data file: /Users/piyushwanchoo/Documents/Post_Doc/Papers_at_JHU/Cu_HT_spall/Data_compiler_code/your_combined_filename.csv
+2025-08-25 13:35:25,631 - INFO - Columns in the dataset: ['Filename', 'Material', 'Peak Velocity (m/s)', 'Plateau Mean Velocity (m/s)', 'Plateau Velocity StdDev (m/s)', 'Pullback Minimum (m/s)', 'Pullback Minimum Err (m/s)', 'Recompression Peak (m/s)', 'Time at Peak (ns)', 'Time at Minimum (ns)', 'Time at Recompression Peak (ns)', 'Plateau Start Time (ns)', 'Plateau End Time (ns)', 'Spall Strength (GPa)', 'Spall Strength Err (GPa)', 'Strain Rate (s^-1)', 'Strain Rate Err (s^-1)', 'Hugoniot Stress (GPa)', 'Rise Slope (m/s/s)', 'Pullback Slope (m/s/s)', 'Recompression Slope (m/s/s)', 'First Maxima (m/s)', 'First Maxima Err (m/s)', 'Minima (m/s)', 'Minima Err (m/s)', 'Recompression Velocity (m/s)', 'Time at Recompression Peak (s)', 'model_lines_info', 'model_intersections', 'Processing Status', 'Peak Shock Stress (GPa)', 'Shock Stress Error (GPa)', 'Performed By_meta', 'Date_meta', 'Launch ID', 'Experiment Type', 'Notes & Comments', 'Grant Funding', 'Drive Laser Mode', 'Oscillator Setting', 'Launch Ratio', 'System Configuration', 'High Speed Camera', 'Amplifier Setting', 'Focusing Lens Arrangement', 'Theoretical Beam Diameter', 'New Energy Measurement', 'Beam Shaper Input Beam Diameter', 'Energy', 'Beam Shaper', 'Fluence', 'Effective Focal Length', 'Return Signal Strength', 'Sample Recovery Method', 'Beam Profiler Exposure', 'Beam Profiler Gain', 'Beam Profile Filename', 'Launch Package Holder', 'Check Vacuum', 'Base Pressure', 'Experiment Day Counter', 'Seed Laser Wavelength', 'Reference Laser Wavelength', 'Performed By_material', 'Date_material', 'Spacer Flag', 'Sample Flag', 'Flyer ID', 'Sample Name', 'Spacer Type', 'Flyer Column Location', 'Spacer Attachment Method', 'Sample Attachment Method', 'Flyer Row Location', 'Spacer Attachment Adhesive', 'Cutting Procedures Used', 'Sample Diameter', 'Sample Thickness']
+2025-08-25 13:35:25,631 - INFO - Unique materials in the dataset: ['Nano' 'Poly']
+2025-08-25 13:35:25,632 - INFO - Applied log10 transformation to Strain Rate (s^-1)
+2025-08-25 13:35:25,634 - INFO - Data cleaning complete. Removed 9 invalid rows
+2025-08-25 13:35:25,638 - INFO - Poly - Final dataset: 46 samples, 2 features
+2025-08-25 13:35:25,638 - INFO - Poly - Feature ranges:
+2025-08-25 13:35:25,638 - INFO -   Strain Rate (s^-1): [953140.000, 2476500.000]
+2025-08-25 13:35:25,638 - INFO -   Hugoniot Stress (GPa): [5.362, 8.960]
+2025-08-25 13:35:25,639 - INFO - Poly - Target range: [2.485, 3.520] GPa
+2025-08-25 13:35:25,643 - INFO - Nano - Final dataset: 84 samples, 2 features
+2025-08-25 13:35:25,644 - INFO - Nano - Feature ranges:
+2025-08-25 13:35:25,644 - INFO -   Strain Rate (s^-1): [966420.000, 3210200.000]
+2025-08-25 13:35:25,644 - INFO -   Hugoniot Stress (GPa): [4.975, 8.264]
+2025-08-25 13:35:25,644 - INFO - Nano - Target range: [2.542, 4.348] GPa
+2025-08-25 13:35:25,649 - ERROR - Error in analysis: 'BayesianOptimizationConfig' object has no attribute 'constraint_handling'
+2025-08-25 13:35:25,654 - INFO - Successfully loaded data file: /Users/piyushwanchoo/Documents/Post_Doc/Papers_at_JHU/Cu_HT_spall/Data_compiler_code/your_combined_filename.csv
+2025-08-25 13:35:25,654 - INFO - Columns in the dataset: ['Filename', 'Material', 'Peak Velocity (m/s)', 'Plateau Mean Velocity (m/s)', 'Plateau Velocity StdDev (m/s)', 'Pullback Minimum (m/s)', 'Pullback Minimum Err (m/s)', 'Recompression Peak (m/s)', 'Time at Peak (ns)', 'Time at Minimum (ns)', 'Time at Recompression Peak (ns)', 'Plateau Start Time (ns)', 'Plateau End Time (ns)', 'Spall Strength (GPa)', 'Spall Strength Err (GPa)', 'Strain Rate (s^-1)', 'Strain Rate Err (s^-1)', 'Hugoniot Stress (GPa)', 'Rise Slope (m/s/s)', 'Pullback Slope (m/s/s)', 'Recompression Slope (m/s/s)', 'First Maxima (m/s)', 'First Maxima Err (m/s)', 'Minima (m/s)', 'Minima Err (m/s)', 'Recompression Velocity (m/s)', 'Time at Recompression Peak (s)', 'model_lines_info', 'model_intersections', 'Processing Status', 'Peak Shock Stress (GPa)', 'Shock Stress Error (GPa)', 'Performed By_meta', 'Date_meta', 'Launch ID', 'Experiment Type', 'Notes & Comments', 'Grant Funding', 'Drive Laser Mode', 'Oscillator Setting', 'Launch Ratio', 'System Configuration', 'High Speed Camera', 'Amplifier Setting', 'Focusing Lens Arrangement', 'Theoretical Beam Diameter', 'New Energy Measurement', 'Beam Shaper Input Beam Diameter', 'Energy', 'Beam Shaper', 'Fluence', 'Effective Focal Length', 'Return Signal Strength', 'Sample Recovery Method', 'Beam Profiler Exposure', 'Beam Profiler Gain', 'Beam Profile Filename', 'Launch Package Holder', 'Check Vacuum', 'Base Pressure', 'Experiment Day Counter', 'Seed Laser Wavelength', 'Reference Laser Wavelength', 'Performed By_material', 'Date_material', 'Spacer Flag', 'Sample Flag', 'Flyer ID', 'Sample Name', 'Spacer Type', 'Flyer Column Location', 'Spacer Attachment Method', 'Sample Attachment Method', 'Flyer Row Location', 'Spacer Attachment Adhesive', 'Cutting Procedures Used', 'Sample Diameter', 'Sample Thickness']
+2025-08-25 13:35:25,655 - INFO - Unique materials in the dataset: ['Nano' 'Poly']
+2025-08-25 13:35:25,656 - INFO - Applied log10 transformation to Strain Rate (s^-1)
+2025-08-25 13:35:25,658 - INFO - Data cleaning complete. Removed 9 invalid rows
+2025-08-25 13:35:25,662 - INFO - Poly - Final dataset: 46 samples, 2 features
+2025-08-25 13:35:25,663 - INFO - Poly - Feature ranges:
+2025-08-25 13:35:25,663 - INFO -   Strain Rate (s^-1): [953140.000, 2476500.000]
+2025-08-25 13:35:25,663 - INFO -   Hugoniot Stress (GPa): [5.362, 8.960]
+2025-08-25 13:35:25,663 - INFO - Poly - Target range: [2.485, 3.520] GPa
+2025-08-25 13:35:25,667 - INFO - Nano - Final dataset: 83 samples, 2 features
+2025-08-25 13:35:25,668 - INFO - Nano - Feature ranges:
+2025-08-25 13:35:25,668 - INFO -   Strain Rate (s^-1): [966420.000, 3210200.000]
+2025-08-25 13:35:25,668 - INFO -   Hugoniot Stress (GPa): [4.975, 8.264]
+2025-08-25 13:35:25,668 - INFO - Nano - Target range: [2.542, 4.348] GPa
+2025-08-25 13:35:25,671 - ERROR - Error in analysis: 'BayesianOptimizationConfig' object has no attribute 'constraint_handling'

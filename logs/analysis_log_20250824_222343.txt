@@ -1,0 +1,6 @@
+2025-08-24 22:23:43,986 - ERROR - Error loading data file: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-24 22:23:43,986 - ERROR - Error in analysis: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-24 22:23:43,986 - ERROR - Error loading data file: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-24 22:23:43,986 - ERROR - Error in analysis: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-24 22:23:43,986 - ERROR - Error loading data file: [Errno 2] No such file or directory: 'spall_data.csv'
+2025-08-24 22:23:43,986 - ERROR - Error in analysis: [Errno 2] No such file or directory: 'spall_data.csv'
