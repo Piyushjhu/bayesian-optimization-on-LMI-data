@@ -56,10 +56,10 @@ Thumbs.db
 logs/*.txt
 *.log
 
-# Results and outputs (optional - you might want to keep these)
-# example_results/
-# example_results_conservative/
-# example_results_custom/
+# Results and outputs (exclude large result directories)
+example_results/
+example_results_conservative/
+example_results_custom/
 
 # Data files (keep these private)
 *.csv
