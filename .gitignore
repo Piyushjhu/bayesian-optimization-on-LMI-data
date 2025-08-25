@@ -57,15 +57,28 @@ Thumbs.db
 logs/*.txt
 *.log
 
-# Results and outputs (exclude large result directories)
+# Results and outputs (exclude all result directories)
 example_results/
 example_results_conservative/
 example_results_custom/
+example_results_*/
 
-# Data files (keep these private)
+# Data files (exclude all input/output data)
 *.csv
 *.xlsx
 *.xls
+*.txt
+*.json
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Logs (exclude log files)
+logs/
+*.log
 
 # Temporary files
 *.tmp
