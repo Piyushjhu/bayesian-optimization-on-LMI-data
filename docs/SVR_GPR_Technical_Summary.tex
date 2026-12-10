@@ -1,0 +1,109 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{siunitx}
+
+\title{Technical Summary: SVR and GPR Surface Generation for Copper Spall Strength}
+\author{Analysis Summary}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Methodology}
+
+\subsection{Data Preprocessing}
+\begin{itemize}
+    \item 2-sigma filtering for outlier removal
+    \item Regression-based outlier removal (95\% CI)
+    \item StandardScaler normalization
+    \item $\log_{10}$ transformation of strain rate
+    \item Final dataset: 124 samples (46 Poly, 78 Nano)
+\end{itemize}
+
+\subsection{Support Vector Regression (SVR)}
+
+\textbf{Kernel}: RBF with material-specific parameters
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Parameter & Poly & Nano \\
+\midrule
+$C$ (regularization) & 0.8 & 1.0 \\
+$\epsilon$ (tolerance) & 0.2 & 0.18 \\
+$\gamma$ (RBF parameter) & 0.1 & 0.12 \\
+Max iterations & 3000 & 3000 \\
+\bottomrule
+\end{tabular}
+\caption{SVR hyperparameters for material-specific optimization}
+\end{table}
+
+\subsection{Gaussian Process Regression (GPR)}
+
+\textbf{Kernel Structure}: $k(x, x') = C \cdot (RBF_{local} + RBF_{global}) + \text{WhiteKernel}$
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Parameter & Poly & Nano \\
+\midrule
+Local RBF length scale & 0.075 & 0.1125 \\
+Global RBF length scale & 0.8 & 1.0 \\
+White noise level & $1 \times 10^{-5}$ & $2 \times 10^{-5}$ \\
+$\alpha$ (regularization) & $7.5 \times 10^{-9}$ & $7.5 \times 10^{-8}$ \\
+Optimizer & L-BFGS-B & L-BFGS-B \\
+Restarts & 12 & 12 \\
+\bottomrule
+\end{tabular}
+\caption{GPR hyperparameters with 25\% enhanced local responsiveness}
+\end{table}
+
+\section{Surface Generation}
+
+\subsection{Grid Configuration}
+\begin{itemize}
+    \item Resolution: 25 × 25 points
+    \item Strain rate range: 5.9 to 6.4 (log₁₀ scale)
+    \item Poly-specific range: 6.2 to 6.4 (log₁₀ scale)
+    \item Shock stress: Material-specific min/max
+\end{itemize}
+
+\subsection{Uncertainty Visualization (GPR)}
+\begin{itemize}
+    \item Mean surface colored by uncertainty ($\sigma$)
+    \item Color mapping: Green (low) → Yellow → Red (high)
+    \item Opacity: 0.8-0.9 for visibility
+    \item Colorbar: 6 ticks, 3 decimal precision
+\end{itemize}
+
+\section{Key Features}
+
+\subsection{SVR Characteristics}
+\begin{itemize}
+    \item Smooth surfaces with reduced local sensitivity
+    \item Regularized predictions via lower $C$ values
+    \item Enhanced tolerance through higher $\epsilon$ values
+    \item Broader kernel influence via reduced $\gamma$ values
+\end{itemize}
+
+\subsection{GPR Characteristics}
+\begin{itemize}
+    \item Dual RBF kernels for multi-scale pattern capture
+    \item Material-specific parameter optimization
+    \item 25\% enhanced local responsiveness
+    \item Comprehensive uncertainty quantification
+    \item Data-density-aware uncertainty bounds
+\end{itemize}
+
+\section{Implementation}
+
+\textbf{Software}: Python with scikit-learn, Plotly, NumPy, Pandas
+\textbf{Visualization}: Interactive 3D surfaces with uncertainty coloring
+\textbf{Output}: HTML files with enhanced font sizes (50\% increase)
+
+\end{document}

@@ -27,8 +27,6 @@ env/
 ENV/
 env.bak/
 venv.bak/
-ml_operations/
-ml_operations/
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -53,28 +51,45 @@ ml_operations/
 ehthumbs.db
 Thumbs.db
 
-# Logs
-logs/*.txt
-*.log
+# Local inputs, generated results, and presentation files
+/data/*
+!/data/README.md
+/CuTi_optimization/data/*
+!/CuTi_optimization/data/README.md
+reference_outputs/
+/runs/
+example_results*/
+*.local.*
+*.[pP][pP][tT]
+*.[pP][pP][tT][xXmM]
+*.[kK][eE][yY]
+*.[pP][dD][fF]
 
-# Results and outputs (exclude all result directories)
-example_results/
-example_results_conservative/
-example_results_custom/
-example_results_*/
-
-# Data files (exclude all input/output data)
+# Private data formats
 *.csv
+*.tsv
 *.xlsx
 *.xls
+*.xlsm
+*.numbers
 *.txt
 *.json
 *.pkl
 *.pickle
 *.h5
 *.hdf5
+*.parquet
+*.feather
+*.tdms
+*.mat
 *.npy
 *.npz
+
+# Share dependency manifests and empty schema templates
+!/requirements.txt
+!/requirements-lock.txt
+!/CuTi_optimization/templates/experiments.csv
+!/CuTi_optimization/templates/candidates.csv
 
 # Logs (exclude log files)
 logs/

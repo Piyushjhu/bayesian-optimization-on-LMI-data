@@ -29,23 +29,23 @@ setup(
     description="A comprehensive machine learning package for spall strength data analysis with Enhanced Bayesian Optimization",
     long_description=read_readme(),
     long_description_content_type="text/markdown",
-    url="https://github.com/mloperations/spall-strength-analysis",
-    packages=find_packages(),
+    url="https://github.com/Piyushjhu/bayesian-optimization-on-LMI-data",
+    packages=find_packages(include=["ML_operations", "ML_operations.*"]),
     classifiers=[
         "Development Status :: 4 - Beta",
         "Intended Audience :: Science/Research",
         "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
         "Programming Language :: Python :: 3",
-        "Programming Language :: Python :: 3.8",
-        "Programming Language :: Python :: 3.9",
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
         "Topic :: Scientific/Engineering :: Artificial Intelligence",
         "Topic :: Scientific/Engineering :: Physics",
         "Topic :: Scientific/Engineering :: Information Analysis",
     ],
-    python_requires=">=3.8",
+    python_requires=">=3.10",
     install_requires=read_requirements(),
     extras_require={
         "dev": [
@@ -63,7 +63,7 @@ setup(
     },
     entry_points={
         "console_scripts": [
-            "ml-operations=ML_operations.src.main:run_ml_analysis",
+            "ml-operations=ML_operations.example_usage:main",
         ],
     },
     include_package_data=True,
@@ -80,8 +80,8 @@ setup(
         "uncertainty quantification",
     ],
     project_urls={
-        "Bug Reports": "https://github.com/mloperations/spall-strength-analysis/issues",
-        "Source": "https://github.com/mloperations/spall-strength-analysis",
+        "Bug Reports": "https://github.com/Piyushjhu/bayesian-optimization-on-LMI-data/issues",
+        "Source": "https://github.com/Piyushjhu/bayesian-optimization-on-LMI-data",
         "Documentation": "https://mloperations.readthedocs.io/",
     },
 )
